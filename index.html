@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rehoboth Scents</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+<script defer src="script.js"></script>
+</head>
+
+<body>
+
+<!-- NAV -->
+<header class="glass">
+  <h1 class="logo">Rehoboth Scents</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#scents">Scents</a>
+    <a href="#quiz">Find Your Scent</a>
+    <a href="#cart">Cart (<span id="cartCount">0</span>)</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-overlay"></div>
+  <div class="hero-content reveal">
+    <h2>Wear The Word</h2>
+    <p>Luxury fragrances inspired by faith, identity & purpose</p>
+    <button onclick="scrollToSection('scents')">Explore Collection</button>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="reveal">
+  <h2>Our Mission</h2>
+  <p>
+    Every scent is more than fragrance — it's a reminder of who you are in God.
+    Walk boldly, confidently, and carry His Word with you daily.
+  </p>
+</section>
+
+<!-- SCENTS -->
+<section id="scents">
+  <h2 class="reveal">Signature Collection</h2>
+  <div class="grid" id="productGrid"></div>
+</section>
+
+<!-- QUIZ -->
+<section id="quiz" class="glass reveal">
+  <h2>Find Your Scent</h2>
+  <select id="mood">
+    <option value="">Choose Mood</option>
+    <option>Confident</option>
+    <option>Peaceful</option>
+    <option>Bold</option>
+    <option>Romantic</option>
+  </select>
+  <button onclick="recommend()">Discover</button>
+  <p id="result"></p>
+</section>
+
+<!-- CART -->
+<section id="cart" class="reveal">
+  <h2>Your Cart</h2>
+  <ul id="cartItems"></ul>
+  <h3 id="total"></h3>
+  <button onclick="checkout()">Checkout via WhatsApp</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="socials">
+    <a href="https://wa.me/27624618776"><i class="fab fa-whatsapp"></i></a>
+    <a href="https://instagram.com/rehobothscents"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-tiktok"></i></a>
+    <a href="#"><i class="fab fa-facebook"></i></a>
+  </div>
+  <p>© 2026 Rehoboth Scents</p>
+</footer>
+
+</body>
+</html>
